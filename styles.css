@@ -1,0 +1,83 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #ffb6c1; /* Light pink */
+    color: #ff1493; /* Deep pink */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Prevent scrolling when button moves */
+}
+
+#container {
+    text-align: center;
+    background-color: #fff0f5; /* Lavender blush */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+    border: 5px solid #ff69b4; /* Hot pink border */
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+#buttons {
+    margin-bottom: 20px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 1.5em;
+    padding: 15px 30px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+#yes-btn {
+    background-color: #ff1493; /* Deep pink */
+    color: white;
+}
+
+#yes-btn:hover {
+    background-color: #ff69b4; /* Hot pink */
+    transform: scale(1.05);
+}
+
+#no-btn {
+    background-color: #ffb6c1; /* Light pink */
+    color: #ff1493;
+}
+
+#no-btn:hover {
+    background-color: #ff69b4;
+    color: white;
+}
+
+#message {
+    font-size: 2em;
+    margin-top: 20px;
+    display: none;
+}
+
+#sad-texts {
+    margin-top: 20px;
+}
+
+.sad-text {
+    font-size: 1.2em;
+    margin: 5px 0;
+    opacity: 0;
+    animation: fadeIn 1s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
